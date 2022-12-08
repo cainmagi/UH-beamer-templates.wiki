@@ -67,12 +67,12 @@ Certainly, you can make the transitions work in different modes:
 
 ```tex
 
-\begin{document}
+\begin[..., handout]{document}
 
 ...
 
 \begin{frame}{Example}
-\onslide<1|trans:1-|handout:1->{
+\onslide<1-|trans:1-|handout:1->{
   \begin{block}{}
     Shown on all pages.
   \end{block}

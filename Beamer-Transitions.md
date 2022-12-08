@@ -66,8 +66,11 @@ If you are not using `beamer` mode, you need to specify the transition case:
 Certainly, you can make the transitions work in different modes:
 
 ```tex
+\documentclass[...,handout]{beamer}
 
-\begin[..., handout]{document}
+...
+
+\begin{document}
 
 ...
 
